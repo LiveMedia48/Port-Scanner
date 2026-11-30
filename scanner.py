@@ -57,7 +57,6 @@ def scan_port(target, port):
 
 def main():
     show_live_media_banner()
-    show_live_media_banner()
     parser = argparse.ArgumentParser(description="LiveMedia Port Scanner")
     parser.add_argument("-t", "--target", required=True, help="Target IP address")
     parser.add_argument("-p", "--ports", default="1-1000", help="Port range (e.g., 1-1000)")
