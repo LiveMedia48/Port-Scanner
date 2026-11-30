@@ -56,12 +56,12 @@ python scanner.py -t 192.168.1.1 -p 1-1000
 
 > ⚠️ **Disclaimer:** This tool is for educational purposes only. Do not use it to scan networks without permission. The author is not responsible for any misuse.
 
-## Live Media clone banner
+## Clone with Live Media banner
 
-To show the Live Media banner immediately before Git's normal clone progress when cloning repositories owned by `LiveMedia48`, enable the optional shell integration once:
+To show the Live Media banner first and then Git's real clone progress, run:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/LiveMedia48/LiveMedia48-Template/main/scripts/install-live-media-clone-banner.sh)
+curl -fsSL https://raw.githubusercontent.com/LiveMedia48/LiveMedia48-Template/main/clone-live-media.sh | bash -s -- https://github.com/LiveMedia48/REPOSITORY.git
 ```
 
-After installation, use the normal `git clone` command. The banner appears only for `github.com/LiveMedia48/` clone URLs; other Git commands and other owners' repositories are unaffected. This is opt-in because GitHub does not run repository scripts during an ordinary clone.
+Replace `REPOSITORY` with this project's name. Works in Kali Linux and Termux. This one-shot command does not install anything or change shell/system settings; it runs only the requested clone.
